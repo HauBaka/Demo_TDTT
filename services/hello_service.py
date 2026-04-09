@@ -5,7 +5,7 @@ from loguru import logger
 class HelloService:
     def __init__(self):
         pass
-
+ 
     def say_hello(self, name: str) -> dict:
         result = {"message": f"Hello, {name}!"}
         id = helloRepo.add_hello_data(result)
